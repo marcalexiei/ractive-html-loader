@@ -7,7 +7,7 @@
 [![issues][issuesBadge]][issuesURL]
 
 [CIBadge]: https://img.shields.io/github/actions/workflow/status/marcalexiei/ractive-html-loader/ci.yml?style=for-the-badge&logo=github&event=push&label=CI
-[CIURL]: https://github.com/marcalexiei/ractive-html-loader/actions/workflows/CI.yml/badge.svg
+[CIURL]: https://github.com/marcalexiei/ractive-html-loader/actions/workflows/ci.yml
 [CodeStyleBadge]: https://img.shields.io/badge/code_style-prettier-ff69b4.svg?style=for-the-badge&logo=prettier
 [CodeStyleURL]: https://prettier.io
 [npmVersionBadge]: https://img.shields.io/npm/v/ractive-html-loader.svg?style=for-the-badge&logo=npm
